@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "SparsaSDK",
-            url: "https://github.com/sparsa-inc/sparsa-mobile-sdk-ios/releases/download/v1.2.8/SparsaSDK.xcframework.zip",
-            checksum: "1264102c6a6e7cd9bb4b468c3385d7896c06829d2dfc957b2577579646e13381"
+            url: "https://github.com/sparsa-inc/sparsa-mobile-sdk-ios/releases/download/v1.2.9/SparsaSDK.xcframework.zip",
+            checksum: "e9a356191e0f784e6a53dd6783cf45fdc6c205fa4a4b337d7afcdf124d53235c"
         )
     ]
 )
